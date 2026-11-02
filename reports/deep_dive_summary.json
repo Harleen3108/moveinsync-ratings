@@ -1,14 +1,14 @@
 {
-  "unbiased_written_reviews": 15091,
-  "n_4_5_star": 9896,
-  "n_1_2_star": 4641,
+  "unbiased_written_reviews": 15139,
+  "n_4_5_star": 9932,
+  "n_1_2_star": 4653,
   "median_words_4_5": 2.0,
   "median_words_1_2": 11.0,
   "pct_4_5_star_3_words_or_fewer": 67.7,
   "crash_reviews_1_2_star": {
     "Aug-Oct 2026": [
-      26,
-      194
+      28,
+      206
     ],
     "Jan-Jul 2026": [
       21,
