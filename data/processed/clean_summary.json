@@ -1,14 +1,14 @@
 {
   "rows_raw_files": 23765,
-  "rows_after_dedupe": 16737,
-  "duplicates_removed": 7028,
-  "rows_with_text": 16736,
+  "rows_after_dedupe": 16769,
+  "duplicates_removed": 6996,
+  "rows_with_text": 16768,
   "rows_empty_text": 1,
-  "rows_in_unbiased_sample": 15191,
+  "rows_in_unbiased_sample": 15223,
   "unbiased_window_start": "2019-11-21 21:02:38",
-  "newest_review": "2026-11-07 09:42:53",
+  "newest_review": "2026-11-14 12:33:04",
   "oldest_review": "2014-04-19 09:52:15",
-  "newest_age_days": 2,
+  "newest_age_days": 1,
   "stale": false,
   "unbiased_score_mix_pct": {
     "1": 26.6,
@@ -17,15 +17,15 @@
     "4": 9.2,
     "5": 56.4
   },
-  "reply_rate_pct_all": 48.4,
+  "reply_rate_pct_all": 48.3,
   "short_reviews_le3_words_pct": 47.4,
   "non_latin_text_pct": 4.3,
   "possible_duplicate_text_rows": 500,
   "rows_by_star": {
-    "1": 5041,
-    "2": 1172,
-    "3": 555,
-    "4": 1395,
-    "5": 8574
+    "1": 5050,
+    "2": 1173,
+    "3": 557,
+    "4": 1397,
+    "5": 8592
   }
 }

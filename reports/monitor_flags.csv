@@ -1,6 +1,6 @@
 check,level,detail,n
-freshness,OK,newest review 2026-11-07 (2 days old),15191
-1-star share,OK,"22.6% in the last 28 days (n=199) vs 24.7% in the previous 90 (n=717); diff -2.1 pts, p=0.546",199
-theme CRASH,WATCH,"App won't open / crashes / stuck / blank: 16.5% of recent 1-2 star reviews vs 5.8% before (+10.8 pts, p=0.0002). Owner: App (Mobile)",121
-versions,OK,no app version with enough reviews is clearly worse than the rest,174
-replies,WATCH,6.7% of 1-2 star reviews from the last 28 days (excluding the newest 3) have a developer reply; floor is 50%,45
+freshness,OK,newest review 2026-11-14 (2 days old),15223
+1-star share,OK,"23.6% in the last 28 days (n=178) vs 25.1% in the previous 90 (n=716); diff -1.5 pts, p=0.670",178
+theme CRASH,WATCH,"App won't open / crashes / stuck / blank: 15.5% of recent 1-2 star reviews vs 6.5% before (+9.0 pts, p=0.0021). Owner: App (Mobile)",116
+versions,OK,no app version with enough reviews is clearly worse than the rest,154
+replies,WATCH,4.5% of 1-2 star reviews from the last 28 days (excluding the newest 3) have a developer reply; floor is 50%,44
