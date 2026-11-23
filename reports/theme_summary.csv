@@ -1,14 +1,14 @@
 theme,label,stage,owner,severity,reviews,pct_of_negative,pct_1star_only
-app_slow_bugs,"App slow / buggy / ""not working"" (unspecified)",All stages,App (Mobile),2,921,19.7,18.8
-booking_flow,Booking / cancel / edit / wait-list flow,Booking,Product + App,3,737,15.8,15.4
-tracking_eta,Live tracking / GPS / ETA wrong,Pre-pickup + Ride,App (Maps/Telematics) + vendor GPS,2,580,12.4,11.5
-login_auth,Login / session / sign-out,Access,App (Mobile + Auth),3,464,9.9,9.8
-app_crash_open,App won't open / crashes / stuck / blank,All stages,App (Mobile),3,448,9.6,9.3
-service_delay_ops,Cab late / not assigned / route problems,Pickup + Ride,Operations / Transport desk / Vendor (+ routing),2,299,6.4,6.5
+app_slow_bugs,"App slow / buggy / ""not working"" (unspecified)",All stages,App (Mobile),2,922,19.7,18.8
+booking_flow,Booking / cancel / edit / wait-list flow,Booking,Product + App,3,738,15.8,15.4
+tracking_eta,Live tracking / GPS / ETA wrong,Pre-pickup + Ride,App (Maps/Telematics) + vendor GPS,2,581,12.4,11.5
+login_auth,Login / session / sign-out,Access,App (Mobile + Auth),3,465,9.9,9.9
+app_crash_open,App won't open / crashes / stuck / blank,All stages,App (Mobile),3,449,9.6,9.3
+service_delay_ops,Cab late / not assigned / route problems,Pickup + Ride,Operations / Transport desk / Vendor (+ routing),2,300,6.4,6.5
 ui_ux,Confusing UI / redesign / usability,All stages,Product + Design,1,292,6.2,6.0
-support_helpdesk,Helpdesk / support / no response,Issue raising,Support + Operations,2,253,5.4,6.0
-otp,OTP not received / not working,Access + Boarding,App + SMS/OTP service,3,222,4.7,4.9
-notifications,Notifications / reminders / pop-ups,Pre-pickup,App + Product,2,131,2.8,2.8
+support_helpdesk,Helpdesk / support / no response,Issue raising,Support + Operations,2,254,5.4,6.0
+otp,OTP not received / not working,Access + Boarding,App + SMS/OTP service,3,224,4.8,4.9
+notifications,Notifications / reminders / pop-ups,Pre-pickup,App + Product,2,132,2.8,2.8
 driver_contact,Cannot call / contact the driver,Pre-pickup + Boarding,App + Product,2,129,2.8,2.6
 boarding_verification,Check-in / QR scan / face-mask / vehicle verification,Boarding,App + Product (safety checks),3,87,1.9,1.6
 rating_feedback,Forced / blocked trip rating or survey,Post-trip,Product,1,65,1.4,1.3

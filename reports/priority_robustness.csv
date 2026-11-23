@@ -1,5 +1,5 @@
 rank,code,score,pct_sims_top1,pct_sims_top3
-1,BOOK,9.59,53.0,92.0
+1,BOOK,9.52,52.0,92.0
 2,CRASH,8.46,30.0,88.0
 3,LOG,5.92,10.0,58.0
 4,SLOW,4.38,6.0,35.0
