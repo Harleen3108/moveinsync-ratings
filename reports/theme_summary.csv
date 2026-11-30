@@ -1,9 +1,9 @@
 theme,label,stage,owner,severity,reviews,pct_of_negative,pct_1star_only
 app_slow_bugs,"App slow / buggy / ""not working"" (unspecified)",All stages,App (Mobile),2,922,19.7,18.8
-booking_flow,Booking / cancel / edit / wait-list flow,Booking,Product + App,3,738,15.8,15.4
+booking_flow,Booking / cancel / edit / wait-list flow,Booking,Product + App,3,738,15.7,15.4
 tracking_eta,Live tracking / GPS / ETA wrong,Pre-pickup + Ride,App (Maps/Telematics) + vendor GPS,2,581,12.4,11.5
 login_auth,Login / session / sign-out,Access,App (Mobile + Auth),3,465,9.9,9.9
-app_crash_open,App won't open / crashes / stuck / blank,All stages,App (Mobile),3,449,9.6,9.3
+app_crash_open,App won't open / crashes / stuck / blank,All stages,App (Mobile),3,450,9.6,9.3
 service_delay_ops,Cab late / not assigned / route problems,Pickup + Ride,Operations / Transport desk / Vendor (+ routing),2,300,6.4,6.5
 ui_ux,Confusing UI / redesign / usability,All stages,Product + Design,1,292,6.2,6.0
 support_helpdesk,Helpdesk / support / no response,Issue raising,Support + Operations,2,254,5.4,6.0
