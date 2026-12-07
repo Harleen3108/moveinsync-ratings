@@ -1,6 +1,6 @@
 check,level,detail,n
-freshness,OK,newest review 2026-11-28 (2 days old),15287
-1-star share,OK,"20.1% in the last 28 days (n=159) vs 25.9% in the previous 90 (n=695); diff -5.8 pts, p=0.128",159
-themes,OK,"no theme moved by 5+ pts with p<0.01 (recent n=93, baseline n=411)",93
-versions,OK,no app version with enough reviews is clearly worse than the rest,137
-replies,WATCH,0.0% of 1-2 star reviews from the last 28 days (excluding the newest 3) have a developer reply; floor is 50%,35
+freshness,OK,newest review 2026-12-05 (2 days old),15311
+1-star share,OK,"22.7% in the last 28 days (n=128) vs 25.3% in the previous 90 (n=692); diff -2.6 pts, p=0.527",128
+themes,OK,"no theme moved by 5+ pts with p<0.01 (recent n=86, baseline n=420)",86
+versions,OK,no app version with enough reviews is clearly worse than the rest,114
+replies,WATCH,0.0% of 1-2 star reviews from the last 28 days (excluding the newest 3) have a developer reply; floor is 50%,31

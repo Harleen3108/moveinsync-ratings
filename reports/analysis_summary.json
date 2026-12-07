@@ -1,14 +1,14 @@
 {
-  "unbiased_n": 15287,
+  "unbiased_n": 15311,
   "first_review": "2019-11-21",
-  "last_review": "2026-11-28",
+  "last_review": "2026-12-05",
   "recent_vs_previous_90d": {
-    "recent_n": 628,
-    "recent_1star_pct": 23.6,
-    "previous_n": 784,
-    "previous_1star_pct": 26.0,
-    "diff_pct_points": -2.5,
-    "p_value": 0.29
+    "recent_n": 604,
+    "recent_1star_pct": 24.2,
+    "previous_n": 771,
+    "previous_1star_pct": 25.7,
+    "diff_pct_points": -1.5,
+    "p_value": 0.521
   },
   "versions_with_enough_n": 25,
   "top_reply_openers": {
@@ -16,7 +16,7 @@
     "Thank you very much for your 5-star review!!!": 649,
     "Thanks a lot for your rating and safe rides :)": 405
   },
-  "reply_rate_negative_pct_all_years": 47.8,
+  "reply_rate_negative_pct_all_years": 47.7,
   "reply_rate_1_2_star_by_year_pct": {
     "2019": 66.1,
     "2020": 62.2,
@@ -28,8 +28,8 @@
     "2026": 1.3
   },
   "theme_window_n": {
-    "recent": 400,
-    "previous": 338
+    "recent": 393,
+    "previous": 344
   },
   "mentions_update_pct_neg": 11.1
 }
